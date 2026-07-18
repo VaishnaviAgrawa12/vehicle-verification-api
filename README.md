@@ -1,8 +1,3 @@
-Alright — here’s your updated **README.md** for a **Vehicle Verification API** portfolio project that covers both RC Advance and Chassis-to-RC Advance APIs.
-
-You can paste this into your `README.md` file:
-
----
 
 ````markdown
 # Vehicle Verification API – Secure Node.js Backend
